@@ -1,0 +1,6 @@
+git version
+git init iniciar o rep. do git  no pc
+git config global user.name 'seu nome'
+git config global user.e-mail "seu e-mail'
+git add. / git add* git add nome_arquivo.html
+git rm --cached nome_arquivo
